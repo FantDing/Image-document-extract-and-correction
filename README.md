@@ -1,3 +1,5 @@
+
+
 # 简介
 hahaha~~ 很开心又开始做新项目了，是《数字图像分析》大作业。实现文档提取与矫正。
 *整个项目只用到了opencv*的IO操作(包括卷积，生成高斯滤波器等等) 
@@ -15,7 +17,7 @@ hahaha~~ 很开心又开始做新项目了，是《数字图像分析》大作�
 > 默认. 有时间我添加下参数选项, 选择python还是c++版本
 
 ## 环境
-- `pip install opencv-python numpy`
+- `pip install opencv-python numpy matplotlib`
 ## run
 - `python main.py`
 - 在`main.py`中可以修改需要提取的文件，结果保存在`result`文件夹中
